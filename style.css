@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* Flowbite v4 theme with custom properties */
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite"
+
+@theme {
+  /* Neutral palette from Flowbite */
+  --color-neutral-primary: oklch(95% 0.02 280);
+  --color-neutral-secondary: oklch(91% 0.03 280);
+  --color-neutral-tertiary: oklch(87% 0.04 280);
+  --color-neutral-primary-medium: oklch(85% 0.02 280);
+  
+  /* Brand colors */
+  --color-fg-brand: oklch(60% 0.15 260);
+  
+  /* Heading and body text */
+  --color-heading: oklch(98% 0.01 280);
+  --color-body: oklch(30% 0.05 280);
+  
+  /* Border colors */
+  --color-border-default: oklch(70% 0.05 280);
+  --color-border-default-medium: oklch(65% 0.05 280);
+  
+  /* Tertiary (hover) background */
+  --color-neutral-tertiary: oklch(87% 0.04 280);
+  --color-neutral-tertiary-medium: oklch(75% 0.06 280);
+  
+  /* Secondary soft (background) */
+  --color-neutral-secondary-soft: oklch(93% 0.02 280);
+}
+
+/* Dark mode variants */
+.dark {
+  --color-neutral-primary: oklch(15% 0.02 280);
+  --color-neutral-secondary: oklch(19% 0.03 280);
+  --color-neutral-tertiary: oklch(23% 0.04 280);
+  --color-neutral-primary-medium: oklch(17% 0.02 280);
+  --color-fg-brand: oklch(75% 0.15 260);
+  --color-heading: oklch(95% 0.01 280);
+  --color-body: oklch(80% 0.05 280);
+  --color-border-default: oklch(35% 0.05 280);
+  --color-border-default-medium: oklch(40% 0.05 280);
+  --color-neutral-secondary-soft: oklch(13% 0.02 280);
+}
+
+/* Apply Flowbite utilities */
+@layer components {
+  .rounded-base { border-radius: 0.5rem; }
+}
